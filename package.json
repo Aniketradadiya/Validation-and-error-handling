@@ -1,0 +1,24 @@
+{
+  "name": "validation-and-error-handling-api",
+  "version": "1.0.0",
+  "description": "Node.js Express API demonstrating schema validation on request bodies, centralized error handling, and clean JSON error responses without stack traces.",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "zod",
+    "validation",
+    "error-handling"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2",
+    "zod": "^3.24.2"
+  }
+}
